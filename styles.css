@@ -231,3 +231,19 @@ h2{font-size:clamp(36px,4vw,54px);letter-spacing:-.06em}
   }
   #services { padding-top: 82px; padding-bottom: 82px; }
 }
+
+
+/* Portrait visibility fix: render the supplied photo without blend-mode tinting */
+.portrait-frame { background: #e9edf3; }
+.portrait-backdrop { background: #e9edf3; }
+.portrait {
+  display: block;
+  object-fit: cover;
+  object-position: center 12%;
+  mix-blend-mode: normal;
+  filter: none;
+  opacity: 1;
+}
+.portrait-shade {
+  background: linear-gradient(180deg, transparent 68%, rgba(6,8,13,.32) 100%);
+}
