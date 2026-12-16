@@ -116,3 +116,9 @@ h2{font-size:clamp(36px,4vw,54px);letter-spacing:-.06em}
   h1{font-size:clamp(48px,13vw,62px)}.section{padding-top:88px}.section-head{margin-bottom:30px}.project-card{padding:23px;border-radius:20px}.project-card h3{font-size:23px}.metrics{gap:22px}.metrics b{font-size:19px}
   .service-grid{border-radius:20px}.service{padding:25px}.contact-card{padding:27px;border-radius:23px}.about-grid{gap:30px}.proof-grid div{padding:19px 14px}
 }
+
+
+/* Client-facing KRISHNA business positioning */
+.brand > span:last-child,.footer > div:first-child{letter-spacing:.08em}
+.contact-card h2{max-width:620px}
+@media(max-width:650px){.hero-actions .btn{width:100%;justify-content:center}}
