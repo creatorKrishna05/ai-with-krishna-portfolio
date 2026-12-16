@@ -247,3 +247,144 @@ h2{font-size:clamp(36px,4vw,54px);letter-spacing:-.06em}
 .portrait-shade {
   background: linear-gradient(180deg, transparent 68%, rgba(6,8,13,.32) 100%);
 }
+
+
+/* ===== KRISHNA: cohesive premium hybrid design system ===== */
+/* The contrast is intentional: dark brand sections anchor the story;
+   light sections keep projects and capabilities easy to scan. */
+:root {
+  --brand-ink: #0b1428;
+  --brand-navy: #101c35;
+  --brand-paper: #f5f7fb;
+  --brand-white: #ffffff;
+  --brand-muted: #60708a;
+  --brand-line: #e2e8f1;
+  --brand-violet: #635bce;
+  --brand-teal: #087f78;
+}
+html { scroll-padding-top: 88px; }
+body { background: #080d18; }
+::selection { background: rgba(139,125,255,.28); color: #fff; }
+a:focus-visible, button:focus-visible {
+  outline: 3px solid #8e86ff;
+  outline-offset: 4px;
+}
+.nav-wrap { background: rgba(8,13,24,.90); border-bottom-color: rgba(255,255,255,.10); }
+.nav-links { gap: clamp(14px,2vw,28px); }
+.nav-links a { transition: color .2s ease, background .2s ease, border-color .2s ease; }
+.nav-links a:hover { color: #fff; }
+.nav-cta { border-color: rgba(255,255,255,.18); }
+.hero { min-height: min(850px, calc(100vh - 74px)); }
+.hero-copy { max-width: 690px; }
+.hero-lead { max-width: 610px; }
+.portrait-shell {
+  border-radius: 28px;
+  border-color: rgba(255,255,255,.16);
+  background: linear-gradient(145deg,#182440,#0c1426);
+  box-shadow: 0 28px 80px rgba(0,0,0,.34);
+}
+.portrait-frame { border-radius: 20px 20px 0 0; overflow: hidden; }
+.portrait { object-position: center 9%; }
+.proof-strip {
+  background: #111d35;
+  border-block: 1px solid rgba(255,255,255,.10);
+}
+.proof-grid div { border-color: rgba(255,255,255,.12); }
+.proof-grid strong { color: #fff; }
+.proof-grid span { color: #b0bdd2; }
+
+/* Light editorial sections: projects, skills and about */
+#work, #stack, #about {
+  background: var(--brand-paper);
+  color: var(--brand-ink);
+}
+#work, #stack {
+  position: relative;
+  isolation: isolate;
+}
+#work .section-head, #stack .section-head { max-width: 1080px; }
+#work h2, #stack h2, #about h2 { color: var(--brand-ink); }
+#work .kicker, #stack .kicker, #about .kicker { color: #586987; }
+#work .section-intro, #stack .section-intro { color: var(--brand-muted); }
+#work .project-card {
+  border-radius: 20px;
+  border-color: #e1e7f0;
+  box-shadow: 0 10px 30px rgba(18,34,63,.055);
+  transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease;
+}
+#work .project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 18px 42px rgba(18,34,63,.11);
+}
+#work .project-card.featured { background: linear-gradient(135deg,#fff,#f0f2ff); }
+#work .project-card.wide { background: linear-gradient(135deg,#effaf8,#fff); }
+#work .project-card h3 { color: #14213a; }
+#work .project-card p { color: #5a6880; }
+#work .tags span { color: #454b81; background: #f0f1ff; border-color: #e0e2fa; }
+#work .card-links a, #work .text-link { color: #4c50a5; font-weight: 800; }
+#work .metrics b { color: #15213a; }
+#stack .stack-list { border-color: #dce4ef; }
+#stack .stack-row { border-color: #dce4ef; }
+#stack .stack-row > span { color: #586a87; }
+#stack .stack-row b { color: #263754; background: #fff; border-color: #dfe6f1; }
+#stack .principles { background: #fff; border-color: #e0e6ef; box-shadow: 0 12px 32px rgba(18,34,63,.06); }
+#stack .principles li { color: #53627a; border-color: #e8edf4; }
+#about { border-block: 1px solid #e1e7f0; }
+#about .about-copy p { color: #53627a; }
+#about .journey span { color: #34445f; background: #fff; border-color: #dce4ef; }
+
+/* Dark expertise and contact sections create a consistent brand anchor */
+#services {
+  background: #101b33;
+  color: #f5f7ff;
+  border-block: 1px solid rgba(255,255,255,.08);
+}
+#services .kicker { color: #a9a4ff; }
+#services h2 { color: #fff; }
+#services .section-intro { color: #b1bfd4; }
+#services .service-grid { background: #15223d; border-color: rgba(255,255,255,.10); }
+#services .service { background: linear-gradient(155deg,#1b2b4b,#14213a); border-color: rgba(255,255,255,.09); }
+#services .service h3 { color: #fff; }
+#services .service p { color: #b5c2d6; }
+#services .service > div { color: #9fadd0; }
+.contact-section { background: #080d18; }
+.contact-card {
+  border-radius: 26px;
+  border-color: rgba(139,125,255,.30);
+  background: radial-gradient(ellipse at 0 0,rgba(139,125,255,.18),transparent 48%),linear-gradient(135deg,#15213c,#0e182d);
+  box-shadow: 0 24px 70px rgba(0,0,0,.24);
+}
+.contact-card h2 { color: #fff; }
+.contact-card>div:first-child>p:not(.kicker) { color: #b4c1d6; }
+.contact-line { border-color: rgba(255,255,255,.12); }
+.contact-line span { color: #a5b3ca; }
+.contact-line b { color: #f2f5fb; }
+.footer { border-color: rgba(255,255,255,.12); color: #9eabc0; }
+
+/* Services & pricing is a focused, consistently dark catalogue page */
+.catalog-hero h1 { color: #fff; }
+.catalog-card, .price-panel, .process-panel {
+  background: linear-gradient(145deg,#172440,#101a30);
+  border-color: rgba(255,255,255,.11);
+  box-shadow: 0 12px 34px rgba(0,0,0,.12);
+}
+.catalog-card h2, .price-panel h3 { color: #f5f7ff; }
+.catalog-card p, .catalog-card li, .price-panel>p { color: #b1bfd4; }
+.catalog-card .deliverable { color: #d4deef; border-color: rgba(255,255,255,.12); }
+.price-row { border-color: rgba(255,255,255,.12); }
+.process-step { background: rgba(255,255,255,.035); border-color: rgba(255,255,255,.12); }
+.catalog-cta { background: linear-gradient(120deg,rgba(139,125,255,.18),rgba(54,223,207,.07)); }
+.catalog-cta h2 { color: #fff; }
+.catalog-cta p { color: #b1bfd4; }
+
+@media (max-width: 900px) {
+  .hero { min-height: auto; }
+  .proof-grid { gap: 0; }
+}
+@media (max-width: 650px) {
+  .nav-links { background: #101a30; border: 1px solid rgba(255,255,255,.12); box-shadow: 0 18px 40px rgba(0,0,0,.28); }
+  #work, #stack { padding-left: 14px; padding-right: 14px; }
+  #services { padding-top: 82px; padding-bottom: 82px; }
+  .proof-grid div { border-color: rgba(255,255,255,.12); }
+  .contact-card { padding: 26px; }
+}
