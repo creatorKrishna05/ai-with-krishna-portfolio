@@ -122,3 +122,112 @@ h2{font-size:clamp(36px,4vw,54px);letter-spacing:-.06em}
 .brand > span:last-child,.footer > div:first-child{letter-spacing:.08em}
 .contact-card h2{max-width:620px}
 @media(max-width:650px){.hero-actions .btn{width:100%;justify-content:center}}
+
+
+/* ===== HYBRID CORPORATE PRESENTATION ===== */
+/* Dark hero + light case studies + dark expertise + light capability section */
+#work,
+#stack {
+  width: 100%;
+  padding-left: max(22px, calc((100% - var(--max)) / 2));
+  padding-right: max(22px, calc((100% - var(--max)) / 2));
+  background: #f4f7fc;
+  color: #111a2e;
+}
+#work .kicker,
+#stack .kicker { color: #586987; }
+#work h2,
+#stack h2 { color: #111a2e; }
+#work .section-intro,
+#stack .section-intro { color: #5d6b83; }
+#work .project-card {
+  background: #fff;
+  border: 1px solid #dfe6f1;
+  box-shadow: 0 12px 34px rgba(20, 39, 76, .055);
+}
+#work .project-card:hover {
+  background: #fff;
+  border-color: #9c9af5;
+  box-shadow: 0 18px 42px rgba(40, 55, 100, .11);
+}
+#work .project-card.featured {
+  background: linear-gradient(135deg, #fff, #f0f2ff);
+  border-color: #d8dcf8;
+}
+#work .project-card.wide {
+  background: linear-gradient(135deg, #f0fbfa, #fff);
+}
+#work .project-num,
+#work .case-study-grid small { color: #697894; }
+#work .project-card h3 { color: #121d35; }
+#work .project-card p { color: #586780; }
+#work .case-study-grid div {
+  background: #f7f9fd;
+  border-color: #e3e9f3;
+}
+#work .case-study-grid span { color: #394963; }
+#work .tags span {
+  background: #f1f2ff;
+  border-color: #e1e2fb;
+  color: #454b81;
+}
+#work .flow span {
+  background: #eeefff;
+  border-color: #dfe0ff;
+  color: #454b81;
+}
+#work .flow b { color: #71809c; }
+#work .metrics b { color: #18233b; }
+#work .metrics small { color: #687791; }
+#work .card-links a,
+#work .text-link { color: #4d50a6; }
+#work .card-links a:hover,
+#work .text-link:hover { color: #087f78; }
+
+#stack .stack-list { border-color: #dce4ef; }
+#stack .stack-row { border-color: #dce4ef; }
+#stack .stack-row > span { color: #596b88; }
+#stack .stack-row b {
+  color: #253653;
+  background: #fff;
+  border-color: #dfe6f1;
+}
+#stack .principles {
+  background: #fff;
+  border-color: #dfe6f1;
+  box-shadow: 0 12px 34px rgba(20, 39, 76, .05);
+}
+#stack .principles li { color: #52627b; border-color: #e8edf4; }
+
+#services {
+  background: #0d1427;
+  color: #f4f7ff;
+  padding-top: 112px;
+  padding-bottom: 112px;
+}
+#services .section-intro { color: #a0aec8; }
+#services .service-grid { background: #111b32; }
+#services .service { background: linear-gradient(155deg, #172440, #101a30); }
+#services .service h3 { color: #f4f7ff; }
+
+#about {
+  background: #eef2f9;
+  color: #111a2e;
+  border-color: #dce4ef;
+}
+#about h2 { color: #111a2e; }
+#about .about-copy p { color: #52627b; }
+#about .journey span {
+  color: #34445f;
+  background: #fff;
+  border-color: #dce4ef;
+}
+#about .journey b { color: #7b89a0; }
+
+@media (max-width: 650px) {
+  #work, #stack {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+  #services { padding-top: 82px; padding-bottom: 82px; }
+}
